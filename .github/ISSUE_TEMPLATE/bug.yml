@@ -1,0 +1,13 @@
+name: Bug report
+description: Reportar um problema
+labels: [bug]
+body:
+- type: textarea
+  attributes:
+    label: Descrição
+- type: textarea
+  attributes:
+    label: Passos para reproduzir
+- type: input
+  attributes:
+    label: Versão / SHA

@@ -1,0 +1,10 @@
+name: Feature
+description: Propor uma melhoria
+labels: [enhancement]
+body:
+- type: textarea
+  attributes:
+    label: Objetivo e KPI
+- type: textarea
+  attributes:
+    label: Design / Arquitetura

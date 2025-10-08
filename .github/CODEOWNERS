@@ -1,0 +1,5 @@
+# CODEOWNERS
+* @joao-foundation @core-ossatura
+/docs/ @joao-foundation
+/src/ @core-ossatura
+/.github/ @infra-ossatura
